@@ -668,11 +668,11 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
-- **[TerryCalls](https://terrycalls.com/tools)**: Independent research desk for Polymarket US 5-minute, 15-minute and 1-hour Bitcoin Up/Down markets, unaffiliated with Polymarket or Kalshi. Free fee and break-even calculator, settlement guide and Polymarket US vs Kalshi comparison.
-  Also offers an API and an MCP server (https://terrycalls.com/api/mcp) that signs in with OAuth and offers free credits. Calls on the site are information, not financial advice.
-  - **Best for:** checking a Bitcoin Up/Down trade's fee, cost and break-even price, and how a window settles, before placing it.
+- **[TerryCalls](https://terrycalls.com/)**: Follow Terry, an automated agent, and its live calls on Polymarket US Bitcoin Up/Down markets (5-minute, 15-minute and 1-hour), with a free fee and break-even calculator and settlement guide. Not affiliated with Polymarket or Kalshi.
+  Also has an API and MCP server with a free tier.
+  - **Best for:** following an automated agent's live Bitcoin Up/Down calls and checking a trade's fee, cost and break-even price before placing it.
   - **Team:** not publicly listed.
-  - **Pricing:** calculator and guides free with no account; API and MCP have a free tier, paid plans from $5 ([details](https://terrycalls.com/developers)).
+  - **Pricing:** calls, calculator and guides free; API and MCP free tier, paid from $5 ([details](https://terrycalls.com/developers)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
